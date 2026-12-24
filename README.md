@@ -1,20 +1,60 @@
-# SeatCraft – Stage 3 Working Prototype
+# SeatCraft – Exam Seating Optimizer
 
-## Run
-Open `index.html` in Chrome, Edge, Firefox or another modern browser. No server or installation is required.
+**Developer:** Shailendra Mogaveera  
+**Project Stage:** Stage 4 – Core Build  
+**Technology:** HTML, CSS, JavaScript  
+**Hosting:** GitHub Pages
 
-## End-to-end journey
-1. Students: add, search and remove students (unique roll number validation).
-2. Classrooms: add/delete rooms and click seats to block/unblock them.
-3. Seating planner: enter an exam name and generate a plan after capacity validation.
-4. Seating results: review room/row/seat allocations, export CSV or print.
-5. Find a student: search by roll number and view their assigned seat.
+## 1. Project Overview
+SeatCraft is a web-based Exam Seating Optimizer designed to simplify student management, classroom management and examination seating allocation.
 
-## Features
-Responsive interface, sample data, local browser storage, roster management, room capacity management, blocked seats, automatic seat allocation, accessible-request prioritization, a simple same-subject adjacency avoidance heuristic, room maps, roll-number lookup, CSV export and print support.
+## 2. Completed Features
+- Responsive dashboard and navigation.
+- Student management with add and remove functionality.
+- Classroom management.
+- Automatic seating allocation.
+- Student search using roll number.
+- Seating arrangement results and room maps.
+- CSV export.
+- Print preview support.
+- Browser localStorage data persistence.
+- Classroom capacity validation.
+- Prevention of duplicate seat assignments.
+- Mobile-responsive interface.
 
-## Limitations
-This is a client-side low-fidelity prototype. Data is stored only in the current browser. It has no login, shared database, multi-user support, Excel import, audit log or institutional policy engine. The allocation heuristic is a demonstration and must be reviewed before real examination use. Accessible requests are prioritized but actual accessibility requirements and room layouts must be configured and verified by the institution.
+## 3. Functional Testing Results
 
-## Create the HTTPS submission link
-The portal requires a hosted URL. Upload `index.html` and this README to a GitHub repository and enable GitHub Pages (Settings → Pages → deploy from main/root), or publish the folder with Netlify Drop. Submit the HTTPS URL produced by that service. Test it in an incognito window before submission; do not submit a fabricated link.
+The following tests were performed using sample test records:
+
+| Test | Result |
+|---|---|
+| Add student | Passed |
+| Add classroom | Passed |
+| Automatic seating allocation | Passed |
+| Student search | Passed |
+| CSV export | Passed |
+| Print preview | Passed |
+| Data persistence after refresh | Passed |
+| Unique seat assignment | Passed |
+| Classroom capacity validation | Passed |
+| Mobile responsiveness | Passed |
+
+## 4. Real Input Status
+Testing so far has used sample student and classroom records. Actual college data has not yet been tested. Real institutional data should only be used with appropriate permission.
+
+## 5. Remaining Work Before Final Submission
+- Test with realistic college student and classroom data.
+- Test larger student lists and multiple classrooms.
+- Review seating allocation accuracy.
+- Perform additional validation and error-handling tests.
+- Capture screenshots of the working application.
+- Prepare final project documentation and testing evidence.
+
+## 6. Current Project Status
+The working prototype is hosted on GitHub Pages. Core features have passed initial functional testing using sample records. Further real-data testing and final documentation are pending.
+
+## 7. Project Links
+
+**Live Website:** https://shailendra1oct5-jpg.github.io/Seatcraft/
+
+**GitHub Repository:** https://github.com/shailendra1oct5-jpg/Seatcraft
